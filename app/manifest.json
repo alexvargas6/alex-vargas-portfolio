@@ -1,0 +1,13 @@
+
+{
+  "name": "Alex Vargas – Portafolio",
+  "short_name": "AlexV",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0b0f14",
+  "background_color": "#0b0f14",
+  "icons": [
+    { "src": "/68472343.jpg", "sizes": "512x512", "type": "image/jpeg" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
